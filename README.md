@@ -1,5 +1,7 @@
 # ReachStream Email Verifier MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-reachstream-hq-email-verifier-mcp-c65f7011/badge.svg)](https://www.tensorblock.co/mcp/servers/github-reachstream-hq-email-verifier-mcp-c65f7011)
+
 Verify email addresses from Claude, ChatGPT or any MCP client. ReachStream Email Verifier is a hosted remote MCP server: connect the URL below, sign in with your ReachStream account, and ask your assistant to check one email or a list of up to 10,000. It can also re-check catch-all and risky results and settle them as Valid or Invalid in the same request.
 
 ```
